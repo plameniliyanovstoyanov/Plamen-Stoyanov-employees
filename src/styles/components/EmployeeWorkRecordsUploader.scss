@@ -1,0 +1,83 @@
+.file-uploader {
+  &__content {
+    max-width: 100%;
+  }
+  
+  &__actions {
+    display: flex;
+    flex-direction: row;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    
+    p {
+      text-align: center;
+      margin: 0;
+      font-size: 0.875rem;
+      color: #666;
+      font-style: italic;
+      padding-top: 13px;
+    }
+  }
+}
+
+.file-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.file-input {
+  flex: 1;
+  
+  &::-webkit-file-upload-button {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 12px;
+    font-weight: 600;
+    font-size: 13px;
+    content: "Choose File";
+  }
+}
+
+.file-info {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(59, 130, 246, 0.1);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #3b82f6;
+  font-weight: 500;
+  min-width: 200px;
+  
+  span {
+    &:first-child {
+      font-weight: 600;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .file-uploader {
+    &__actions {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+  
+  .file-input-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .file-info {
+    flex-direction: column;
+    gap: 4px;
+    min-width: auto;
+  }
+}

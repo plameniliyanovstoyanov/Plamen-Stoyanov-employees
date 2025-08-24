@@ -1,0 +1,152 @@
+.data-table {
+  padding: 1.5rem;
+  
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  &__title {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    
+    h3 {
+      margin: 0;
+      color: #333;
+      font-size: 1.25rem;
+    }
+  }
+  
+  &__count {
+    background: #e3f2fd;
+    color: #1976d2;
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+  
+  &__controls {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  
+  &__select {
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: white;
+    font-size: 0.875rem;
+    cursor: pointer;
+    
+    &:focus {
+      outline: none;
+      border-color: #4a90e2;
+    }
+  }
+  
+  &__container {
+    overflow-y: auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    
+    &::-webkit-scrollbar {
+      width: 8px;
+    }
+    
+    &::-webkit-scrollbar-track {
+      background: #f1f1f1;
+      border-radius: 4px;
+    }
+    
+    &::-webkit-scrollbar-thumb {
+      background: #c1c1c1;
+      border-radius: 4px;
+      
+      &:hover {
+        background: #a8a8a8;
+      }
+    }
+  }
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  
+  th {
+    background: #e3f2fd;
+    color: #1976d2;
+    font-weight: 600;
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 2px solid #bbdefb;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  
+  td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 0.875rem;
+  }
+  
+  tr {
+    &:hover {
+      background: #f8f9fa;
+    }
+    
+    &.even {
+      background: #fafafa;
+    }
+    
+    &.odd {
+      background: white;
+    }
+  }
+  
+  .row-number {
+    font-weight: 600;
+    color: #666;
+    text-align: center;
+    background: #f8f9fa;
+  }
+  
+  .employee-id {
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .project-id {
+    font-weight: 500;
+    color: #1976d2;
+  }
+  
+  .date-cell {
+    color: #666;
+    font-family: 'Courier New', monospace;
+  }
+  
+  .days-worked {
+    font-weight: 600;
+    color: #2e7d32;
+    text-align: center;
+  }
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  color: #666;
+  font-style: italic;
+}
